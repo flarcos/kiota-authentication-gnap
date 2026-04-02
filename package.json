@@ -1,0 +1,44 @@
+{
+  "name": "@flarcos/kiota-authentication-gnap",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "GNAP (RFC 9635) authentication provider for Kiota-generated API clients with RFC 9421 HTTP Message Signatures",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint src/",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "kiota",
+    "gnap",
+    "rfc9635",
+    "rfc9421",
+    "http-message-signatures",
+    "open-payments",
+    "interledger",
+    "authentication"
+  ],
+  "author": "flarcos",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@microsoft/kiota-abstractions": "^1.0.0-preview.68",
+    "http-message-signatures": "^1.0.4",
+    "jose": "^5.9.0"
+  },
+  "devDependencies": {
+    "@interledger/http-signature-utils": "^2.0.3",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.5.0",
+    "vitest": "^4.1.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
