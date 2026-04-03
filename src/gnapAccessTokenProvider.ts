@@ -227,7 +227,10 @@ export class GnapAccessTokenProvider {
       },
     });
 
-    const tokenResponse = (await response.json()) as GnapAccessToken;
+    const raw = (await response.json()) as Record<string, unknown>;
+
+    // Support both bare token (RFC 9635) and wrapped { access_token: {...} } (Open Payments)
+    const tokenResponse = (raw.access_token ?? raw) as GnapAccessToken;
 
     if (!tokenResponse.value) {
       throw new GnapGrantError(

@@ -1,6 +1,6 @@
 {
   "name": "@flarcos/kiota-authentication-gnap",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "description": "GNAP (RFC 9635) authentication provider for Kiota-generated API clients with RFC 9421 HTTP Message Signatures",
   "main": "dist/index.js",
